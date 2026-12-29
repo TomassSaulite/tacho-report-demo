@@ -424,6 +424,42 @@
         background: var(--red);
         border-top: 1px solid #fff;
       }
+      .track {
+        position: relative;
+      }
+      .track s {
+        position: absolute;
+        top: -4px;
+        bottom: -3px;
+        width: 2px;
+        margin-left: -1px;
+        background: var(--red);
+        box-shadow: 0 0 0 1px #fff;
+      }
+      .sign {
+        display: inline-block;
+        width: 18px;
+        height: 18px;
+        border-radius: 50%;
+        background: var(--red);
+        color: #fff;
+        font-size: 13px;
+        line-height: 18px;
+        text-align: center;
+        margin-right: 7px;
+      }
+      .track .sign {
+        position: absolute;
+        top: -13px;
+        margin: 0 0 0 -9px;
+        box-shadow: 0 0 0 1.5px #fff;
+      }
+      .track .sign.on {
+        box-shadow:
+          0 0 0 2px #fff,
+          0 0 0 5px #f0a020;
+        z-index: 1;
+      }
       .hours {
         display: flex;
         justify-content: space-between;
@@ -560,10 +596,13 @@
           gap: 4px 10px;
           padding: 10px 0;
         }
-        .row .bar,
+        .row .track,
         .row .hours {
           grid-column: 1 / -1;
           grid-row: 2;
+        }
+        .row .track {
+          margin-top: 12px;
         }
         .axis > :not(.hours) {
           display: none;
