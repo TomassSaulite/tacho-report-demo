@@ -1,2 +1,3 @@
-# tacho-report-demo
-Interactive tacho-report demo with a synthetic driver card and downloadable offline HTML report.
+# tacho-report
+
+[Open the demo](https://tomasssaulite.github.io/tacho-report-demo/). Explore a synthetic driver card or select a local .ddd file. Card data stays in your browser. Downloaded reports contain personal information. Indicative only. No certification or legal advice.

@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Driver activity · tacho-report</title><style>* {
+  box-sizing: border-box;
+  print-color-adjust: exact;
+}
+body {
+  margin: 0;
+  background: #f1f5f8;
+  color: #142942;
+  font:
+    14px/1.5 system-ui,
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+main {
+  max-width: 1060px;
+  margin: auto;
+  padding: 28px;
+}
+header {
+  background: #102844;
+  color: white;
+  border-radius: 18px;
+  padding: 24px 30px;
+}
+.row,
+.axis,
+.totals {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+header .row,
+.axis {
+  justify-content: space-between;
+}
+small {
+  color: #7be6d6;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+h1 {
+  font-size: 34px;
+  margin: 12px 0 16px;
+  overflow-wrap: anywhere;
+}
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-top: 1px solid #37516a;
+  padding-top: 16px;
+  color: #bed0e5;
+}
+.metrics strong {
+  display: block;
+  color: white;
+  font-size: 21px;
+}
+h2 {
+  font-size: 20px;
+  margin: 22px 0 10px;
+}
+article,
+aside {
+  background: white;
+  border: 1px solid #dfe6ee;
+  border-radius: 12px;
+  padding: 16px 21px;
+  margin-bottom: 10px;
+  break-inside: avoid;
+}
+aside {
+  background: #fff1cd;
+  border-color: #efb13b;
+  margin-top: 12px;
+}
+article:target {
+  outline: 2px solid #cf3751;
+}
+a {
+  background: #ffeaef;
+  color: #a91e37;
+  font-weight: 700;
+  text-decoration: none;
+  padding: 1px 7px;
+  border-radius: 5px;
+}
+.totals {
+  margin-left: auto;
+  font-size: 13px;
+  color: #52647a;
+}
+b {
+  color: #132944;
+}
+i {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 3px;
+  margin-right: 5px;
+}
+.driving {
+  background: #2462dc;
+  fill: #2462dc;
+}
+.work {
+  background: #ee9b2e;
+  fill: #ee9b2e;
+}
+.availability {
+  background: #9262ca;
+  fill: #9262ca;
+}
+.rest {
+  background: #44b9ac;
+  fill: #44b9ac;
+}
+.unknown {
+  background: #d5dde7;
+  fill: #d5dde7;
+}
+svg {
+  display: block;
+  width: 100%;
+  height: 31px;
+  border-radius: 5px;
+  margin-top: 11px;
+}
+.axis {
+  color: #54687f;
+  font: 12px monospace;
+}
+p,
+footer {
+  font-size: 13px;
+  color: #506178;
+}
+article p {
+  margin: 8px 0 0;
+}
+footer {
+  padding: 10px 0;
+}
+@media (max-width: 900px) {
+  .totals {
+    width: 100%;
+    gap: 6px 12px;
+  }
+}
+@media (max-width: 650px) {
+  main {
+    padding: 12px;
+  }
+  header,
+  article {
+    padding: 15px;
+  }
+  .metrics {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .row {
+    gap: 7px;
+  }
+  small {
+    font-size: 10px;
+  }
+}
+@media print {
+  body {
+    background: white;
+  }
+  main {
+    padding: 0;
+  }
+  h2 {
+    break-after: avoid;
+  }
+}
+nav,
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin-top: 12px;
+}
+nav a,
+.jump {
+  color: #174991;
+  background: #deeafb;
+}
+summary {
+  cursor: pointer;
+  color: #174991;
+  font-weight: 600;
+}
+details {
+  padding: 10px 16px;
+  background: white;
+  border-radius: 10px;
+}
+.stats {
+  justify-content: space-between;
+  font-size: 13px;
+  color: #52647a;
+}
+.stats b {
+  display: block;
+  font-size: 16px;
+}
+.review {
+  color: #a62339;
+  font-weight: 700;
+}
+</style></head>
+<body><main><header><div class="row"><small>◉ &nbsp; TACHO-REPORT</small><small>DRIVER CARD &nbsp; / &nbsp; UTC</small></div>
+<h1>Alex Sample</h1>
+<div class="metrics"><div>Recorded days<strong>3</strong></div><div>Driving<strong>21:50</strong></div><div>Infringements<strong>1</strong></div><div>Card expires<strong>2029-08-31</strong></div></div></header>
+
+<p>Indicative only. No certification or legal advice. Card signatures and completeness are unverified.</p>
+<nav><a href="#activity">Daily activity</a><a href="#checks">Work periods (3)</a><a href="#findings">Infringements</a></nav>
+  <p>Periods to review · 1 driving · 1 working time · 1 country marks. </p>
+  <details><summary>Jump to a flagged period · 1</summary><div><a href="#period-1">2026-03-29 07:00</a> · driving, working time, country marks</div></details>
+  <details><summary>Country log · 5 marks · 0 recorded crossings</summary>
+  <p>UTC · Regulation 165/2014, Art. 34(7). Crossings are separate from start and end marks. Missing events cannot establish whether a border was crossed.</p>
+  <div>2026-03-28 05:55 &nbsp; Begin · LV</div><div>2026-03-28 17:30 &nbsp; End · LT</div><div>2026-03-29 07:00 &nbsp; Begin · LT</div><div>2026-03-30 06:30 &nbsp; Begin · LV</div><div>2026-03-30 16:00 &nbsp; End · LV</div></details>
+<h2 id="activity">Daily activity</h2><article id="d2026-03-28"><div class="row"><strong>2026-03-28</strong>
+    <a class="jump" href="#period-0">Period 1</a>
+    
+    <div class="totals"><span><i class="driving"></i>Driving <b>07:30</b></span><span><i class="work"></i>Work <b>01:45</b></span><span><i class="availability"></i>Availability <b>01:15</b></span><span><i class="rest"></i>Rest <b>13:30</b></span><span><i class="unknown"></i>Unknown <b>00:00</b></span></div></div>
+    <svg role="img" aria-label="Activity for 2026-03-28 UTC" viewBox="0 0 1440 38" preserveAspectRatio="none"><rect class="rest" x="0" width="360" height="28"><title>Rest · 00:00–06:00</title></rect><rect class="work" x="360" width="45" height="28"><title>Work · 06:00–06:45</title></rect><rect class="driving" x="405" width="240" height="28"><title>Driving · 06:45–10:45</title></rect><rect class="rest" x="645" width="60" height="28"><title>Rest · 10:45–11:45</title></rect><rect class="driving" x="705" width="210" height="28"><title>Driving · 11:45–15:15</title></rect><rect class="availability" x="915" width="75" height="28"><title>Availability · 15:15–16:30</title></rect><rect class="work" x="990" width="60" height="28"><title>Work · 16:30–17:30</title></rect><rect class="rest" x="1050" width="390" height="28"><title>Rest · 17:30–24:00</title></rect></svg>
+    <div class="axis"><span>00</span><span>04</span><span>08</span><span>12</span><span>16</span><span>20</span><span>24</span></div></article><article id="d2026-03-29"><div class="row"><strong>2026-03-29</strong>
+    <a class="" href="#period-1">Review 2</a>
+    <a href="#flag-0">#1</a>
+    <div class="totals"><span><i class="driving"></i>Driving <b>07:45</b></span><span><i class="work"></i>Work <b>02:00</b></span><span><i class="availability"></i>Availability <b>00:00</b></span><span><i class="rest"></i>Rest <b>14:15</b></span><span><i class="unknown"></i>Unknown <b>00:00</b></span></div></div>
+    <svg role="img" aria-label="Activity for 2026-03-29 UTC" viewBox="0 0 1440 38" preserveAspectRatio="none"><rect class="rest" x="0" width="420" height="28"><title>Rest · 00:00–07:00</title></rect><rect class="work" x="420" width="90" height="28"><title>Work · 07:00–08:30</title></rect><rect class="driving" x="510" width="300" height="28"><title>Driving · 08:30–13:30</title></rect><rect class="rest" x="810" width="30" height="28"><title>Rest · 13:30–14:00</title></rect><rect class="driving" x="840" width="165" height="28"><title>Driving · 14:00–16:45</title></rect><rect class="work" x="1005" width="30" height="28"><title>Work · 16:45–17:15</title></rect><rect class="rest" x="1035" width="405" height="28"><title>Rest · 17:15–24:00</title></rect><a href="#flag-0"><rect fill="#ce3449" x="510" y="31" width="495" height="6"><title>Infringement #1</title></rect></a></svg>
+    <div class="axis"><span>00</span><span>04</span><span>08</span><span>12</span><span>16</span><span>20</span><span>24</span></div></article><article id="d2026-03-30"><div class="row"><strong>2026-03-30</strong>
+    <a class="jump" href="#period-2">Period 3</a>
+    
+    <div class="totals"><span><i class="driving"></i>Driving <b>06:35</b></span><span><i class="work"></i>Work <b>01:00</b></span><span><i class="availability"></i>Availability <b>01:00</b></span><span><i class="rest"></i>Rest <b>10:25</b></span><span><i class="unknown"></i>Unknown <b>05:00</b></span></div></div>
+    <svg role="img" aria-label="Activity for 2026-03-30 UTC" viewBox="0 0 1440 38" preserveAspectRatio="none"><rect class="rest" x="0" width="390" height="28"><title>Rest · 00:00–06:30</title></rect><rect class="work" x="390" width="60" height="28"><title>Work · 06:30–07:30</title></rect><rect class="driving" x="450" width="185" height="28"><title>Driving · 07:30–10:35</title></rect><rect class="availability" x="635" width="60" height="28"><title>Availability · 10:35–11:35</title></rect><rect class="rest" x="695" width="55" height="28"><title>Rest · 11:35–12:30</title></rect><rect class="driving" x="750" width="210" height="28"><title>Driving · 12:30–16:00</title></rect><rect class="rest" x="960" width="180" height="28"><title>Rest · 16:00–19:00</title></rect><rect class="unknown" x="1140" width="300" height="28"><title>Unknown · 19:00–24:00</title></rect></svg>
+    <div class="axis"><span>00</span><span>04</span><span>08</span><span>12</span><span>16</span><span>20</span><span>24</span></div></article>
+<h2 id="checks">Work periods</h2>
+<p>Longest runs per estimated period. Driving resets after 45 minutes or 15 then 30. Work includes driving and resets after 15 minutes of rest. Availability pauses both counters. Directive 2002/15/EC, Art. 5.</p>
+<p>Country marks within ±60 minutes of first and last work are shown for review. This matching window is an estimate. Gaps split periods. These checks are separate from the parser’s findings.</p>
+<article id="period-0">
+  <div class="row"><a class="jump" href="#d2026-03-28">2026-03-28 06:00 → 17:30</a>
+  <b>Partial period</b>
+  <div class="totals">Start <span class="">LV · 05:55</span> &nbsp; End <span class="">LT · 17:30</span></div></div>
+  <div class="stats">
+  <span>Nonstop drive<b>04:00</b></span>
+  <span>Driving / 04:30<b class="">04:00</b></span>
+  <span>Work / 06:00<b class="">04:45</b></span>
+  <span>Total work<b>09:15</b></span>
+  <span>Breaks / minimum<b class="">01:00 / —</b></span></div>
+  
+  
+  </article><article id="period-1">
+  <div class="row"><a class="jump" href="#d2026-03-29">2026-03-29 07:00 → 17:15</a>
+  
+  <div class="totals">Start <span class="">LT · 07:00</span> &nbsp; End <span class="review">No nearby mark </span></div></div>
+  <div class="stats">
+  <span>Nonstop drive<b>05:00</b></span>
+  <span>Driving / 04:30<b class="review">07:45</b></span>
+  <span>Work / 06:00<b class="review">06:30</b></span>
+  <span>Total work<b>09:45</b></span>
+  <span>Breaks / minimum<b class="review">00:30 / 00:45</b></span></div>
+  <p class="review">Work continued beyond six hours at <a href="#d2026-03-29">2026-03-29 13:00 UTC</a>.</p>
+  <p class="review">Qualifying breaks short by 00:15.</p>
+  <p class="review">Driving exceeded 04:30 without a qualifying break.</p></article><article id="period-2">
+  <div class="row"><a class="jump" href="#d2026-03-30">2026-03-30 06:30 → 16:00</a>
+  <b>Partial period</b>
+  <div class="totals">Start <span class="">LV · 06:30</span> &nbsp; End <span class="">LV · 16:00</span></div></div>
+  <div class="stats">
+  <span>Nonstop drive<b>03:30</b></span>
+  <span>Driving / 04:30<b class="">03:30</b></span>
+  <span>Work / 06:00<b class="">04:05</b></span>
+  <span>Total work<b>07:35</b></span>
+  <span>Breaks / minimum<b class="">00:55 / —</b></span></div>
+  
+  
+  </article>
+<h2 id="findings">Infringements · 1</h2>
+<article id="flag-0"><div class="row"><a href="#d2026-03-29">#1</a><strong>Continuous driving</strong>
+    <span>Art. 7</span><div class="totals">Limit <b>04:30</b> Actual <b>07:45</b></div></div>
+    <p>2026-03-29 08:30 – 2026-03-29 16:45 UTC · Driving of 7h45 without a qualifying break (limit 4h30; break 45 min, or 15 min followed by 30 min)</p></article>
+<footer>Regulation (EC) 561/2006 · Durations in hours:minutes. Red lines show flagged periods.
+Unknown time may count as rest in checks. Review gaps, ferry or train interruptions, weekly rest compensation,
+international exceptions and other derogations manually. This report contains personal data.</footer>
+</main></body></html>
