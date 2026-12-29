@@ -111,9 +111,6 @@
       .btn.main:hover {
         background: #326110;
       }
-      .when {
-        position: relative;
-      }
       #range b {
         font-weight: inherit;
       }
@@ -127,8 +124,9 @@
       #picker {
         position: absolute;
         z-index: 5;
-        right: 0;
-        top: calc(100% + 6px);
+        /* Under its button, but never past the right edge of the page. */
+        left: min(var(--x, 0px), calc(100% - 654px));
+        top: calc(100% - 18px);
         width: 654px;
         display: grid;
         grid-template-columns: 150px 1fr;
@@ -239,11 +237,18 @@
       }
 
       /* Summary */
+      .summary {
+        position: relative;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 18px 52px;
+        padding-block: 24px;
+      }
       #totals {
         display: flex;
         flex-wrap: wrap;
         gap: 14px 52px;
-        padding-block: 24px;
       }
       #totals div {
         font-size: 15px;
@@ -517,18 +522,11 @@
         .wrap {
           padding-inline: 16px;
         }
-        .when {
-          position: static;
-        }
-        header {
-          position: relative;
-        }
         #picker {
-          left: 12px;
-          right: 12px;
+          left: 0;
+          right: 0;
           width: auto;
           grid-template-columns: 1fr;
-          top: 100%;
           padding: 14px 0;
         }
         #shortcuts {
@@ -631,6 +629,18 @@
           <h1 id="name">Loading…</h1>
           <p class="muted" id="source" role="status"></p>
         </div>
+        <input type="file" id="card" accept=".ddd" hidden />
+        <button class="btn" id="choose">Open a .ddd file</button>
+        <button class="btn" id="clear" hidden>Back to sample</button>
+      </div>
+    </header>
+    <main class="wrap">
+      <details class="note" id="warnings" hidden>
+        <summary>This card may be incomplete</summary>
+        <ul></ul>
+      </details>
+      <div class="summary">
+        <div id="totals"></div>
         <div class="when">
           <button
             class="btn"
@@ -661,17 +671,7 @@
             </div>
           </div>
         </div>
-        <input type="file" id="card" accept=".ddd" hidden />
-        <button class="btn" id="choose">Open a .ddd file</button>
-        <button class="btn" id="clear" hidden>Back to sample</button>
       </div>
-    </header>
-    <main class="wrap">
-      <details class="note" id="warnings" hidden>
-        <summary>This card may be incomplete</summary>
-        <ul></ul>
-      </details>
-      <div id="totals"></div>
       <section>
         <div class="title"><h2>Violations</h2></div>
         <div id="violations"></div>
