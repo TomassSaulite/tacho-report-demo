@@ -533,6 +533,24 @@
       footer a {
         color: var(--head-ink);
       }
+      #ahead {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 18px 32px;
+      }
+      #ahead h3 {
+        margin: 0;
+        font-size: 14px;
+        font-weight: 600;
+      }
+      #ahead .value {
+        margin: 4px 0;
+        font-size: 19px;
+        font-weight: 600;
+      }
+      #ahead .late {
+        color: var(--red);
+      }
       @media (max-width: 760px) {
         .wrap {
           padding-inline: 16px;
@@ -692,6 +710,13 @@
           </div>
         </div>
       </div>
+      <section>
+        <div class="title">
+          <h2>Coming up</h2>
+          <span class="muted" id="asof"></span>
+        </div>
+        <div id="ahead"></div>
+      </section>
       <section>
         <div class="title"><h2>Violations</h2></div>
         <div id="violations"></div>
